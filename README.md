@@ -60,6 +60,8 @@ Administrator login details — Username: admin, Password: admin123
 
 ### Ordering Process
 ![Order Process](screenshots/order_process.png)
+![Order Process](screenshots/order_process.png)
+![Order Process](screenshots/order_process.png)
 
 ### Voucher Applied
 ![Voucher Discount](screenshots/voucher_discount.png)
