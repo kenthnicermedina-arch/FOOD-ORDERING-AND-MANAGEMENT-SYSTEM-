@@ -1,0 +1,21 @@
+public class User {
+    private String username;
+    private String password;
+    private String fullName;
+    private String role;
+
+    public User(String username, String password, String fullName, String role) {
+        this.username = username;
+        this.password = password;
+        this.fullName = fullName;
+        this.role = role;
+    }
+
+    public String getUsername() { return username; }
+    public String getFullName() { return fullName; }
+    public String getRole() { return role; }
+
+    public boolean login(String inputUser, String inputPass) {
+        return username.equals(inputUser) && password.equals(inputPass);
+    }
+}
