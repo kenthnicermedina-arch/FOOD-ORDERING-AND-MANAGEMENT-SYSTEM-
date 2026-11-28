@@ -63,7 +63,7 @@ Administrator login details — Username: admin, Password: admin123
 ![Order Process](https://github.com/kenthnicermedina-arch/FOOD-ORDERING-AND-MANAGEMENT-SYSTEM-/blob/5d8dfb8b2a66b4ac398c95b7bb63c2d4bd57db53/src/12.PNG)
 
 ### Voucher Applied
-![Voucher Discount](screenshots/voucher_discount.png)
+![Voucher Discount](https://github.com/kenthnicermedina-arch/FOOD-ORDERING-AND-MANAGEMENT-SYSTEM-/blob/826550190152ef92923efc9a361af0bf97229f00/src/13.PNG)
 ![Voucher Discount](screenshots/voucher_discount.png)
 
 ### Admin Panel
