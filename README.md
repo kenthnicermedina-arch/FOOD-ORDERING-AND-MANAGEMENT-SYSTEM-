@@ -59,7 +59,7 @@ Administrator login details — Username: admin, Password: admin123
 ![Main Menu](https://github.com/kenthnicermedina-arch/FOOD-ORDERING-AND-MANAGEMENT-SYSTEM-/blob/ed40f6232684309943baa54e2801278e7af3a666/src/main_menu.png.PNG)
 
 ### Ordering Process
-![Order Process](screenshots/order_process.png)
+![Order Process](https://github.com/kenthnicermedina-arch/FOOD-ORDERING-AND-MANAGEMENT-SYSTEM-/blob/0a398a9081aea46192210fcb4f1d5c265234583d/src/11.PNG)
 ![Order Process](screenshots/order_process.png)
 ![Order Process](screenshots/order_process.png)
 
