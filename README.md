@@ -60,14 +60,16 @@ Administrator login details — Username: admin, Password: admin123
 
 ### Ordering Process
 ![Order Process](https://github.com/kenthnicermedina-arch/FOOD-ORDERING-AND-MANAGEMENT-SYSTEM-/blob/0a398a9081aea46192210fcb4f1d5c265234583d/src/11.PNG)
+
 ![Order Process](https://github.com/kenthnicermedina-arch/FOOD-ORDERING-AND-MANAGEMENT-SYSTEM-/blob/5d8dfb8b2a66b4ac398c95b7bb63c2d4bd57db53/src/12.PNG)
 
 ### Voucher Applied
 ![Voucher Discount](https://github.com/kenthnicermedina-arch/FOOD-ORDERING-AND-MANAGEMENT-SYSTEM-/blob/826550190152ef92923efc9a361af0bf97229f00/src/13.PNG)
+
 ![Voucher Discount](https://github.com/kenthnicermedina-arch/FOOD-ORDERING-AND-MANAGEMENT-SYSTEM-/blob/0cb5b7fde6b557ca96026206c3e23a2caa405c9e/src/14.PNG)
 
 ### Admin Panel
-![Admin Panel](screenshots/admin_panel.png)
+![Admin Panel](https://github.com/kenthnicermedina-arch/FOOD-ORDERING-AND-MANAGEMENT-SYSTEM-/blob/5bfedf879effca49101f474b1bc91dc21f4f0120/src/15.PNG)
 
 ## Known Limitations
 The program operates through a text console with no graphical interface.
