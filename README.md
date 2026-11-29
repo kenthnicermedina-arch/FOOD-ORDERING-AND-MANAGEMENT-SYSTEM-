@@ -34,7 +34,7 @@ Text files for local data storage
 Any Java-compatible IDE or command-line tools
 
 ## Team Members and Roles
-[Your Name] | Lead Developer and System Design
+[Medina Kenth Nicer E.] | Lead Developer and System Design
 [Member Name] | Documentation and User Testing
 [Member Name] | Quality Assurance and Data Management
 
