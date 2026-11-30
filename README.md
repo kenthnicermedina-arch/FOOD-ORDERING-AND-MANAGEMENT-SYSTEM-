@@ -36,9 +36,11 @@ Manual food ordering processes are often slow and inefficient, leading to longer
 -Any Java-compatible IDE or command-line tools
 
 ## Team Members and Roles
-[Medina Kenth Nicer E.] | Lead Developer and System Design
-[Member Name] | Documentation and User Testing
-[Member Name] | Quality Assurance and Data Management
+Medina, Kenth Nicer E / Project Leader
+
+Borillo, Raine Adrian M. / Lead Programmer
+De Torres, Julius Benedict M. / Documentation
+Ligutan, Christian Edzel S. / System/Design Lead
 
 ## OOP Concepts Demonstrated
 
