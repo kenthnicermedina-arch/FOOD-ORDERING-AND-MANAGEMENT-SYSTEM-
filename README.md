@@ -174,6 +174,9 @@ Add receipt generation and order tracking features.
 
 ## Project Contributors
 Borillo, Raine Adrian M.
+
 De Torres, Julius Benedict M.
+
 Ligutan, Christian Edzel S.
+
 Medina, Kenth Nicer E.
