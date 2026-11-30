@@ -42,7 +42,30 @@ Manual food ordering processes are often slow and inefficient, leading to longer
 
 ## OOP Concepts Demonstrated
 
-# Encapsulation
+### Encapsulation
+
+public class FoodItem {
+    private String name;
+    private double price;
+    private int orderCount;
+
+    public FoodItem(String name, double price) {
+        this.name = name;
+        this.price = price;
+        this.orderCount = 0;
+    }
+
+    public String getName() { return name; }
+    public double getPrice() { return price; }
+    public int getOrderCount() { return orderCount; }
+
+    public void incrementOrderCount(int quantity) {
+        if (quantity > 0) {
+            this.orderCount += quantity;
+        }
+    }
+}
+
 Inheritance
 Abstraction
 Collections Framework
