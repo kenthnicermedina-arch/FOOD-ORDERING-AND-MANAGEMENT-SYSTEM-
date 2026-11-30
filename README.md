@@ -66,9 +66,66 @@ public class FoodItem {
     }
 }
 
-Inheritance
-Abstraction
-Collections Framework
+### Inheritance
+
+public class User {
+    protected String username;
+    protected String password;
+
+    public User(String username, String password) {
+        this.username = username;
+        this.password = password;
+    }
+
+    public boolean login(String inputUser, String inputPass) {
+        return username.equals(inputUser) && password.equals(inputPass);
+    }
+}
+
+public class Admin extends User {
+    public Admin(String username, String password) {
+        super(username, password);
+    }
+
+    public void viewSalesReport(double totalEarnings, FoodItem[] menu) {
+        System.out.println("Total Earnings: " + totalEarnings);
+    }
+}
+
+### Abstraction
+
+public abstract class Voucher {
+    protected String code;
+
+    public Voucher(String code) {
+        this.code = code;
+    }
+
+    public abstract boolean isValid(String inputCode);
+    public abstract double applyDiscount(double totalAmount);
+}
+
+### Polymorphism
+
+public class PercentageVoucher extends Voucher {
+    private double discountRate;
+
+    public PercentageVoucher(String code, double rate) {
+        super(code);
+        this.discountRate = rate;
+    }
+
+    @Override
+    public double applyDiscount(double totalAmount) {
+        return totalAmount * (1 - discountRate);
+    }
+
+    @Override
+    public boolean isValid(String inputCode) {
+        return code.equalsIgnoreCase(inputCode);
+    }
+}
+
 
 ## Instructions for Running the Program
 Ensure Java is installed on your computer.
@@ -110,4 +167,7 @@ Generate detailed sales reports that can be filtered by date.
 Add receipt generation and order tracking features.
 
 ## Project Contributors
-We would like to express our gratitude to our instructor and everyone who supported the development of this project.
+Borillo, Raine Adrian M.
+De Torres, Julius Benedict M.
+Ligutan, Christian Edzel S.
+Medina, Kenth Nicer E.
