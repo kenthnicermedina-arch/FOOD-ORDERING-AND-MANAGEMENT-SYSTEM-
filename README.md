@@ -45,6 +45,7 @@ Ligutan, Christian Edzel S. / System/Design Lead
 ## OOP Concepts Demonstrated
 
 ### Encapsulation
+Encapsulation restricts direct access to an object's internal data, allowing modification only through defined methods. This protects data integrity and prevents unintended changes from external code.
 
 public class FoodItem {
     private String name;
@@ -69,6 +70,7 @@ public class FoodItem {
 }
 
 ### Inheritance
+Inheritance enables the creation of new classes based on existing ones, allowing attributes and methods to be reused and extended without duplication.
 
 public class User {
     protected String username;
@@ -95,6 +97,7 @@ public class Admin extends User {
 }
 
 ### Abstraction
+Abstraction conceals complex implementation details while exposing only essential functionality to the user. This simplifies interaction with the system and reduces dependency on internal code structure.
 
 public abstract class Voucher {
     protected String code;
@@ -108,6 +111,7 @@ public abstract class Voucher {
 }
 
 ### Polymorphism
+Polymorphism allows objects of different classes to be treated as instances of a common superclass, with method behavior determined by the actual object type at runtime.
 
 public class PercentageVoucher extends Voucher {
     private double discountRate;
