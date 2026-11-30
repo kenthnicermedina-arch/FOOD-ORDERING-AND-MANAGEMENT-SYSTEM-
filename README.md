@@ -4,34 +4,36 @@
 Food Ordering and Management System
 
 ## Project Description
-This system is a Java-based console application designed to streamline food ordering and business operations. Customers can browse a variety of food and beverage options, build their orders, and apply discount vouchers at checkout. The system also includes a secure administrative area to monitor order trends, calculate total earnings, and review order history. All information is stored in text files, ensuring that data remains available each time the program runs.
+
+The Development of an Ordering and Management System is a console-based Java application designed to streamline food ordering and business operations for small food establishments. Customers can browse the available menu, select their preferred food and beverage items, specify the quantity they want, and view the total cost of their order instantly. The system also includes a voucher redemption feature that allows customers to enter a voucher code to apply discounts to their total bill. Additionally, a password-protected administrative panel enables business owners to monitor sales performance, track total earnings, view the number of orders for each item, and identify the most ordered and least ordered products. All data such as menu items, order records, and voucher information is stored in text files, ensuring that all records remain available and consistent each time the program is run.
 
 ## Problem Being Addressed
-Manual ordering processes are often slow, prone to error, and make it difficult to track sales performance. Small food establishments frequently lack simple tools to monitor which items are popular, calculate daily income, and maintain consistent records. This project offers a practical solution that automates these tasks without requiring expensive infrastructure or database systems.
+
+Manual food ordering processes are often slow and inefficient, leading to longer customer waiting times and higher chances of order errors. Taking orders by hand makes it difficult to keep accurate records, track sales performance, and monitor which items are popular or not. Small food establishments typically do not have access to expensive or complex software solutions, making it hard for them to calculate daily earnings, review order trends, and maintain consistent business records. This project addresses these issues by providing a simple, automated system that streamlines the ordering process and organizes sales data without requiring complex infrastructure.
 
 ## Project Objectives
-Develop a straightforward ordering workflow that customers can navigate easily.
-Enable voucher redemption to automatically apply discounts to customer orders.
-Provide administrators with clear visibility over sales performance and order statistics.
-Ensure all records persist between sessions using reliable file-based storage.
-Illustrate key Object-Oriented Programming principles through a working application.
+-Develop a straightforward ordering workflow that customers can navigate easily.
+-Enable voucher redemption to automatically apply discounts to customer orders.
+-Provide administrators with clear visibility over sales performance and order statistics.
+-Ensure all records persist between sessions using reliable file-based storage.
+-Illustrate key Object-Oriented Programming principles through a working application.
 
 ## Target Users
-Customers placing food orders and applying discount vouchers.
-Business owners or staff reviewing sales data and item performance.
-Students and developers studying Java programming and file handling.
 
+- Customers: individuals who want to browse the menu, place food orders, specify quantities, view total costs, and redeem discount vouchers.
+- Administrators / Business Owners: personnel responsible for monitoring sales records, tracking total earnings, and reviewing order statistics such as the most ordered and least ordered items.
+  
 ## Main Features
-Organized menu with food and drink options across multiple categories.
-Interactive ordering process that supports multiple items and custom quantities.
-Voucher validation system that computes discount amounts instantly.
-Password-protected administrator panel showing order volumes, revenue figures, and item rankings.
-Automatic saving and loading of menu items, orders, and voucher records.
+-Organized menu with food and drink options across multiple categories.
+-Interactive ordering process that supports multiple items and custom quantities.
+-Voucher validation system that computes discount amounts instantly.
+-Password-protected administrator panel showing order volumes, revenue figures, and item rankings.
+-Automatic saving and loading of menu items, orders, and voucher records.
 
 ## Technologies Used
-Java Programming Language
-Text files for local data storage
-Any Java-compatible IDE or command-line tools
+-Java Programming Language
+-Text files for local data storage
+-Any Java-compatible IDE or command-line tools
 
 ## Team Members and Roles
 [Medina Kenth Nicer E.] | Lead Developer and System Design
@@ -39,8 +41,8 @@ Any Java-compatible IDE or command-line tools
 [Member Name] | Quality Assurance and Data Management
 
 ## OOP Concepts Demonstrated
-Classes and Objects
-Encapsulation
+
+# Encapsulation
 Inheritance
 Abstraction
 Collections Framework
